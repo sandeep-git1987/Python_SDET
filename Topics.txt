@@ -1,0 +1,17 @@
+Variables, Loops, Functions
+Lists, Dicts, Tuples
+Exception Handling
+Virtual Environments
+
+DataFrames
+Merging, Groups
+Missing Values
+Encoding categorical data
+
+Arrays, Slicing
+Broadcasting
+Vectorization
+
+Matplotlib
+Seaborn
+Histograms, Scatterplots, Heatmaps
